@@ -1,0 +1,104 @@
+[
+  {
+    "file": "python.svg",
+    "label": "Python",
+    "source": "https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white",
+    "retrieved": "2026-11-08"
+  },
+  {
+    "file": "pytorch.svg",
+    "label": "PyTorch",
+    "source": "https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white",
+    "retrieved": "2026-11-08"
+  },
+  {
+    "file": "opencv.svg",
+    "label": "OpenCV",
+    "source": "https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white",
+    "retrieved": "2026-11-08"
+  },
+  {
+    "file": "tensorflow.svg",
+    "label": "TensorFlow",
+    "source": "https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white",
+    "retrieved": "2026-11-08"
+  },
+  {
+    "file": "langchain.svg",
+    "label": "LangChain",
+    "source": "https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white",
+    "retrieved": "2026-11-08"
+  },
+  {
+    "file": "langgraph.svg",
+    "label": "LangGraph",
+    "source": "https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white",
+    "retrieved": "2026-11-08"
+  },
+  {
+    "file": "gemini.svg",
+    "label": "Gemini",
+    "source": "https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white",
+    "retrieved": "2026-11-08"
+  },
+  {
+    "file": "rag.svg",
+    "label": "RAG",
+    "source": "https://img.shields.io/badge/RAG-007B83?style=flat-square&logo=&logoColor=white",
+    "retrieved": "2026-11-08"
+  },
+  {
+    "file": "linux.svg",
+    "label": "Linux",
+    "source": "https://img.shields.io/badge/Linux-333333?style=flat-square&logo=linux&logoColor=white",
+    "retrieved": "2026-11-08"
+  },
+  {
+    "file": "docker.svg",
+    "label": "Docker",
+    "source": "https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white",
+    "retrieved": "2026-11-08"
+  },
+  {
+    "file": "aws.svg",
+    "label": "AWS",
+    "source": "https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=&logoColor=white",
+    "retrieved": "2026-11-08"
+  },
+  {
+    "file": "github-actions.svg",
+    "label": "GitHub Actions",
+    "source": "https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white",
+    "retrieved": "2026-11-08"
+  },
+  {
+    "file": "raspberry-pi.svg",
+    "label": "Raspberry Pi",
+    "source": "https://img.shields.io/badge/Raspberry%20Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white",
+    "retrieved": "2026-11-08"
+  },
+  {
+    "file": "esp32.svg",
+    "label": "ESP32",
+    "source": "https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white",
+    "retrieved": "2026-11-08"
+  },
+  {
+    "file": "fastapi.svg",
+    "label": "FastAPI",
+    "source": "https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white",
+    "retrieved": "2026-11-08"
+  },
+  {
+    "file": "make.svg",
+    "label": "Make.com",
+    "source": "https://img.shields.io/badge/Make.com-6D00CC?style=flat-square&logo=make&logoColor=white",
+    "retrieved": "2026-11-08"
+  },
+  {
+    "file": "airtable.svg",
+    "label": "Airtable",
+    "source": "https://img.shields.io/badge/Airtable-1868DB?style=flat-square&logo=airtable&logoColor=white",
+    "retrieved": "2026-11-08"
+  }
+]

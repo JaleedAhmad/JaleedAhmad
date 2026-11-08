@@ -1,10 +1,16 @@
+<div align="center">
+
 # Jaleed Ahmad
 
 `AI/ML Engineer · Electrical Engineering Graduate`
 
 [Portfolio](https://jaleedahmad.github.io/) · [LinkedIn](https://linkedin.com/in/jaleed-ahmad) · [Kaggle](https://www.kaggle.com/jaleedahmad02) · [Email](mailto:jaleedahmad12@gmail.com)
 
-<img src="Cat.gif" alt="Animated cat" width="96">
+<img src="Cat.gif" alt="Animated cat" width="140">
+
+</div>
+
+---
 
 ### `> whoami`
 
@@ -20,79 +26,50 @@ I hold a **BS in Electrical Engineering from Namal University**. My work spans G
 
 I build automation workflows at FlowVeo and work with RAG pipelines, Linux-based application environments, Docker, and deployment workflows at T8 Launchpad. I’m open to engineering roles, freelance work, and technical collaborations.
 
+---
+
 ### `> cat tech_stack.json`
 
-**AI/ML and Computer Vision**
+**👁️ AI/ML and Computer Vision**
+
+![Python](assets/badges/python.svg) ![PyTorch](assets/badges/pytorch.svg) ![OpenCV](assets/badges/opencv.svg) ![TensorFlow](assets/badges/tensorflow.svg)
 
 Python, NumPy, scikit-learn, OpenCV; PyTorch and TensorFlow/Keras for CNNs, image processing, and segmentation. Academic exploration of LSTMs for sensor-sequence recognition.
 
-**Generative AI and Agentic Systems**
+**🤖 Generative AI and Agentic Systems**
+
+![LangChain](assets/badges/langchain.svg) ![LangGraph](assets/badges/langgraph.svg) ![Gemini](assets/badges/gemini.svg) ![RAG](assets/badges/rag.svg)
 
 LLM applications, RAG, embeddings, vector databases; LangChain, LangGraph, ChromaDB, Gemini, Google ADK, and MCP/FastMCP for agent orchestration and tool-use evaluation.
 
-**Cloud, DevOps, and MLOps**
+**☁️ Cloud, DevOps, and MLOps**
+
+![Linux](assets/badges/linux.svg) ![Docker](assets/badges/docker.svg) ![AWS](assets/badges/aws.svg) ![GitHub Actions](assets/badges/github-actions.svg)
 
 Linux, Docker, GitHub Actions, and CI/CD; AWS ECS Fargate and Jenkins in trainee engineering work; GCP Cloud Run and container build/deployment configuration.
 
-**Embedded Systems and Software Development**
+**⚙️ Embedded Systems and Software Development**
+
+![Raspberry Pi](assets/badges/raspberry-pi.svg) ![ESP32](assets/badges/esp32.svg) ![FastAPI](assets/badges/fastapi.svg) ![Make.com](assets/badges/make.svg) ![Airtable](assets/badges/airtable.svg)
 
 Raspberry Pi, ESP32, MPU6050 sensors, sensor integration, and Wi-Fi telemetry; FastAPI, Flask, Streamlit, React/Next.js, and JavaScript/TypeScript. Supporting development with Arduino, C/C++, and Android (Kotlin/Java). Make.com, webhooks, and Airtable for API-connected automation.
 
-### `> ls projects/`
+---
 
-#### [Neural Forensics](https://github.com/JaleedAhmad/ai-image-forensics-app)
+### `> ls -la projects/`
 
-An image-analysis application combining AI agents with metadata and image-processing views to investigate possible generation or manipulation.
-
-**Technologies:** Python, FastAPI, Next.js, Gemini / Groq.
-
-Scene profiling, parallel vision analysis, and an arbitration stage produce a structured assessment.
-
-[Live demo — Neural Forensics](https://ai-image-forensics-app.vercel.app/)
-
-#### [Sentinel](https://github.com/JaleedAhmad/Sentinel)
-
-An experimental multi-agent red-teaming framework for examining prompt injection and tool misuse in a controlled target-agent environment.
-
-**Technologies:** Python, Google ADK, FastMCP, FastAPI.
-
-Coordinates attacker, target, and judge agents, recording attempted attacks and tool calls.
-
-#### [AI Study Notes Agent](https://github.com/JaleedAhmad/ai-study-notes-agent)
-
-A document-based study assistant that generates notes and study materials, retrieves relevant passages, and saves user sessions.
-
-**Technologies:** Python, Streamlit, LangChain, ChromaDB, Supabase.
-
-Text extraction, chunking, Gemini embeddings, and ChromaDB retrieval.
-
-[Live demo — AI Study Notes Agent](https://jaleed02-ai-notes-agent.hf.space/)
-
-#### [ASL Recognition](https://jaleedahmad.github.io/#asl-recognition)
-
-A sensor-based recognition system developed as my Electrical Engineering final-year project, connecting motion-data processing with deep learning.
-
-**Technologies:** Python, PyTorch, MPU6050, CNN, LSTM exploration.
-
-CNN-based recognition uses transformed sensor data; LSTM approaches were explored for comparison.
-
-#### [Weather & Chat Dashboard](https://github.com/JaleedAhmad/weather-chat-dashboard)
-
-A Raspberry Pi dashboard displaying DHT11 temperature and humidity readings alongside an AI chat interface using the latest sensor data.
-
-**Technologies:** Python, Raspberry Pi, DHT11, Flask, JavaScript.
-
-Background GPIO sampling and Flask endpoints supply recent readings to the web dashboard.
-
-#### [TrafficGuard AI](https://github.com/JaleedAhmad/hackathon-trafficguard)
-
-A hackathon prototype for processing urban-disruption reports and demonstrating AI-assisted incident analysis and response planning.
-
-**Technologies:** Python, FastAPI, React, Firebase, GCP Cloud Run.
-
-Includes simulated weather and traffic inputs, plus container build and Cloud Run deployment configuration.
+| Project | Engineering overview |
+| :--- | :--- |
+| 🔎 **[Neural Forensics](https://github.com/JaleedAhmad/ai-image-forensics-app)** | An image-analysis application combining AI agents with metadata and image-processing views to investigate possible generation or manipulation.<br>Scene profiling, parallel vision analysis, and an arbitration stage produce a structured assessment.<br>**Stack:** Python, FastAPI, Next.js, Gemini / Groq<br>[Live demo — Neural Forensics](https://ai-image-forensics-app.vercel.app/) |
+| 🛡️ **[Sentinel](https://github.com/JaleedAhmad/Sentinel)** | An experimental multi-agent red-teaming framework for examining prompt injection and tool misuse in a controlled target-agent environment.<br>Coordinates attacker, target, and judge agents, recording attempted attacks and tool calls.<br>**Stack:** Python, Google ADK, FastMCP, FastAPI |
+| 📚 **[AI Study Notes Agent](https://github.com/JaleedAhmad/ai-study-notes-agent)** | A document-based study assistant that generates notes and study materials, retrieves relevant passages, and saves user sessions.<br>Text extraction, chunking, Gemini embeddings, and ChromaDB retrieval.<br>**Stack:** Python, Streamlit, LangChain, ChromaDB, Supabase<br>[Live demo — AI Study Notes Agent](https://jaleed02-ai-notes-agent.hf.space/) |
+| 🖐️ **[ASL Recognition](https://jaleedahmad.github.io/#asl-recognition)** | A sensor-based recognition system developed as my Electrical Engineering final-year project, connecting motion-data processing with deep learning.<br>CNN-based recognition uses transformed sensor data; LSTM approaches were explored for comparison.<br>**Stack:** Python, PyTorch, MPU6050, CNN, LSTM exploration |
+| 🌦️ **[Weather & Chat Dashboard](https://github.com/JaleedAhmad/weather-chat-dashboard)** | A Raspberry Pi dashboard displaying DHT11 temperature and humidity readings alongside an AI chat interface using the latest sensor data.<br>Background GPIO sampling and Flask endpoints supply recent readings to the web dashboard.<br>**Stack:** Python, Raspberry Pi, DHT11, Flask, JavaScript |
+| 🚦 **[TrafficGuard AI](https://github.com/JaleedAhmad/hackathon-trafficguard)** | A hackathon prototype for processing urban-disruption reports and demonstrating AI-assisted incident analysis and response planning.<br>Includes simulated weather and traffic inputs, plus container build and Cloud Run deployment configuration.<br>**Stack:** Python, FastAPI, React, Firebase, GCP Cloud Run |
 
 **More projects:** [AgentBreak](https://github.com/JaleedAhmad/Agentbreak), [Fundus Vessel Segmentation](https://github.com/JaleedAhmad/fundus-vessel-segmentation), and [AuraBeat](https://github.com/JaleedAhmad/music-recommender). Browse [all repositories](https://github.com/JaleedAhmad?tab=repositories) or the [portfolio’s additional projects](https://jaleedahmad.github.io/#more-projects).
+
+---
 
 ### `> cat experience.log`
 
@@ -126,9 +103,13 @@ Kun Techs | Faisalabad · July 2024 – October 2025
 - Worked on ESP32-based IoT development, sensor integration, and monitoring through web interfaces.
 - Used Wi-Fi for sensor-data transmission and gained exposure to Bluetooth and LoRaWAN communication protocols.
 
+---
+
 ### `> tail -f learning.log`
 
 Exploratory familiarity: **Ollama** for local LLMs and **Stable Diffusion** for image generation. I’m interested in GPU-accelerated inference, model optimization, and efficient AI inference on Linux-based and edge systems.
+
+---
 
 ### `> cat certifications.txt`
 
@@ -145,6 +126,8 @@ Exploratory familiarity: **Ollama** for local LLMs and **Stable Diffusion** for 
 - Infrastructure Modernization on GCP
 
 [View credentials on Credly](https://www.credly.com/users/jaleed-ahmad/skills) · [Additional training](https://jaleedahmad.github.io/#certifications)
+
+---
 
 ### `> ping jaleed`
 
