@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="150" viewBox="0 0 900 150" role="img" aria-label="Sensors and software: Raspberry Pi, ESP32, FastAPI, Make, Airtable">
+  <rect width="900" height="150" rx="18" fill="#121820"/>
+  <rect x="1.5" y="1.5" width="897" height="147" rx="16.5" fill="none" stroke="#3a3328" stroke-width="2"/>
+  <text x="36" y="52" fill="#c9b6e4" font-family="Verdana, Geneva, sans-serif" font-size="22">Sensors and software</text>
+  <text x="36" y="88" fill="#f4efe4" font-family="Verdana, Geneva, sans-serif" font-size="20">Raspberry Pi, ESP32, FastAPI, Make, Airtable</text>
+  <text x="36" y="120" fill="#c8c0b2" font-family="Verdana, Geneva, sans-serif" font-size="18">MPU6050 sensors, Flask, Streamlit, React</text>
+</svg>

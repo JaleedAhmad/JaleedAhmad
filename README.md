@@ -21,60 +21,37 @@ The cat keeps the night shift. I keep the systems honest.
 
 ## Case files
 
-<table>
-  <tr>
-    <td width="34%"><img src="assets/cases/agentbreak-terminal.svg" alt="AgentBreak terminal scan of a sample email agent" width="100%"></td>
-    <td>
-      <strong><a href="https://github.com/JaleedAhmad/Agentbreak">AgentBreak</a></strong><br>
-      Workflow security scanner for LangGraph, CrewAI, and AutoGen. It traces paths from untrusted input to sensitive actions.<br><br>
-      <a href="https://github.com/JaleedAhmad/Agentbreak">Repository</a> · <a href="https://dev.to/jaleedahmad/-i-built-a-tool-that-found-my-langgraph-email-agent-could-be-hijacked-to-forward-the-entire-inbox-3ik7">Launch write-up</a>
-    </td>
-  </tr>
-  <tr>
-    <td><img src="assets/cases/sentinel-dashboard.webp" alt="Sentinel dashboard in an idle state" width="100%"></td>
-    <td>
-      <strong><a href="https://github.com/JaleedAhmad/sentinel">Sentinel</a></strong><br>
-      Red-teaming pipeline for prompt injection and tool misuse, with attacker, target, and judge agents.<br><br>
-      <a href="https://github.com/JaleedAhmad/sentinel">Repository</a> · <a href="https://www.kaggle.com/code/jaleedahmad02/sentinel">Kaggle notebook</a>
-    </td>
-  </tr>
-  <tr>
-    <td><img src="assets/cases/neural-forensics.webp" alt="Neural Forensics analysis dashboard" width="100%"></td>
-    <td>
-      <strong><a href="https://github.com/JaleedAhmad/ai-image-forensics-app">Neural Forensics</a></strong><br>
-      Multi-agent image analysis for generation and manipulation checks, with evidence views and case archives.<br><br>
-      <a href="https://github.com/JaleedAhmad/ai-image-forensics-app">Repository</a> · <a href="https://ai-image-forensics-app.vercel.app/">Live demo</a>
-    </td>
-  </tr>
-  <tr>
-    <td><img src="assets/cases/study-notes.webp" alt="AI Study Notes Agent document interface" width="100%"></td>
-    <td>
-      <strong><a href="https://github.com/JaleedAhmad/ai-study-notes-agent">AI Study Notes Agent</a></strong><br>
-      Turns documents into study guides, retrieves the relevant passages, and keeps saved sessions.<br><br>
-      <a href="https://github.com/JaleedAhmad/ai-study-notes-agent">Repository</a> · <a href="https://jaleed02-ai-notes-agent.hf.space/">Live demo</a>
-    </td>
-  </tr>
-</table>
+<img src="assets/cases/agentbreak-terminal.svg" alt="AgentBreak scan showing high-severity paths in a sample email agent" width="100%">
+
+**[AgentBreak](https://github.com/JaleedAhmad/Agentbreak)**  
+Finding: a sample email agent can carry untrusted inbox text into `send_mail`, and attachment text into a forward. The launch write-up covers a LangGraph email agent that could be pushed to forward the whole inbox.  
+[Repository](https://github.com/JaleedAhmad/Agentbreak) · [Launch write-up](https://dev.to/jaleedahmad/-i-built-a-tool-that-found-my-langgraph-email-agent-could-be-hijacked-to-forward-the-entire-inbox-3ik7)
+
+<img src="assets/cases/sentinel-dashboard.webp" alt="Sentinel dashboard in an idle state" width="100%">
+
+**[Sentinel](https://github.com/JaleedAhmad/sentinel)**  
+Finding: prompt injection and tool misuse are easier to inspect when the attacker, target, and judge leave a record of the attempted calls.  
+[Repository](https://github.com/JaleedAhmad/sentinel) · [Kaggle notebook](https://www.kaggle.com/code/jaleedahmad02/sentinel)
+
+<img src="assets/cases/neural-forensics.webp" alt="Neural Forensics analysis dashboard" width="100%">
+
+**[Neural Forensics](https://github.com/JaleedAhmad/ai-image-forensics-app)**  
+Finding: an image check is more useful when scene profiling, vision analysis, and an arbitration step leave evidence a person can inspect.  
+[Repository](https://github.com/JaleedAhmad/ai-image-forensics-app) · [Live demo](https://ai-image-forensics-app.vercel.app/)
+
+<img src="assets/cases/study-notes.webp" alt="AI Study Notes Agent document interface" width="100%">
+
+**[AI Study Notes Agent](https://github.com/JaleedAhmad/ai-study-notes-agent)**  
+Finding: a study assistant has to retrieve the passage it used, not only generate a clean summary.  
+[Repository](https://github.com/JaleedAhmad/ai-study-notes-agent) · [Live demo](https://jaleed02-ai-notes-agent.hf.space/)
 
 **Also on the bench:** [ASL Recognition](https://jaleedahmad.github.io/#asl-recognition) · [AuraBeat](https://github.com/JaleedAhmad/music-recommender) · [Weather Dashboard](https://github.com/JaleedAhmad/weather-chat-dashboard) · [TrafficGuard](https://github.com/JaleedAhmad/hackathon-trafficguard) · [Fundus Segmentation](https://github.com/JaleedAhmad/fundus-vessel-segmentation) · [all repositories](https://github.com/JaleedAhmad?tab=repositories)
 
 ## Instruments
 
-**Vision and learning**  
-![Python](assets/badges/python.svg) ![PyTorch](assets/badges/pytorch.svg) ![OpenCV](assets/badges/opencv.svg) ![TensorFlow](assets/badges/tensorflow.svg)  
-Python, NumPy, scikit-learn, OpenCV, PyTorch, TensorFlow/Keras. CNNs, image processing, and segmentation.
+<img src="assets/instruments.svg" alt="Vision and learning, agents and retrieval, machines and deploys" width="100%">
 
-**Agents and retrieval**  
-![LangChain](assets/badges/langchain.svg) ![LangGraph](assets/badges/langgraph.svg) ![Gemini](assets/badges/gemini.svg) ![RAG](assets/badges/rag.svg)  
-LLM applications, RAG, embeddings, vector databases, LangChain, LangGraph, ChromaDB, Gemini, Google ADK, and MCP/FastMCP.
-
-**Machines and deploys**  
-![Linux](assets/badges/linux.svg) ![Docker](assets/badges/docker.svg) ![AWS](assets/badges/aws.svg) ![GitHub Actions](assets/badges/github-actions.svg)  
-Linux, Docker, GitHub Actions, CI/CD. AWS ECS Fargate and Jenkins in trainee work. GCP Cloud Run.
-
-**Sensors and software**  
-![Raspberry Pi](assets/badges/raspberry-pi.svg) ![ESP32](assets/badges/esp32.svg) ![FastAPI](assets/badges/fastapi.svg) ![Make.com](assets/badges/make.svg) ![Airtable](assets/badges/airtable.svg)  
-Raspberry Pi, ESP32, MPU6050 sensors, FastAPI, Flask, Streamlit, React/Next.js. Make.com, webhooks, and Airtable for automation.
+<img src="assets/sensors.svg" alt="Sensors and software" width="100%">
 
 ## Shift log
 
@@ -98,7 +75,9 @@ Oracle Cloud Infrastructure AI Foundations Associate, 2025. Google Cloud 2026: A
 
 <div align="center">
 
-<img src="assets/bench-footer.svg" alt="Open bench. Roles, freelance work, or a technical conversation." width="100%">
+<a href="https://jaleedahmad.github.io/">
+<img src="assets/bench-footer.svg" alt="Open the portfolio at jaleedahmad.github.io" width="100%">
+</a>
 
 <p>
 <a href="mailto:jaleedahmad12@gmail.com">Email</a> ·

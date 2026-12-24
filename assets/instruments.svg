@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="400" viewBox="0 0 900 400" role="img" aria-label="Instruments: vision, agents, deploys, and sensors">
+  <rect width="900" height="400" rx="18" fill="#121820"/>
+  <rect x="1.5" y="1.5" width="897" height="397" rx="16.5" fill="none" stroke="#3a3328" stroke-width="2"/>
+  <text x="36" y="46" fill="#e8a84a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" letter-spacing="2">INSTRUMENTS</text>
+
+  <g font-family="Verdana, Geneva, sans-serif">
+    <text x="36" y="96" fill="#c9b6e4" font-size="22">Vision and learning</text>
+    <text x="36" y="128" fill="#f4efe4" font-size="20">Python, PyTorch, OpenCV, TensorFlow</text>
+    <text x="36" y="156" fill="#c8c0b2" font-size="18">CNNs, image processing, segmentation</text>
+
+    <text x="36" y="206" fill="#c9b6e4" font-size="22">Agents and retrieval</text>
+    <text x="36" y="238" fill="#f4efe4" font-size="20">LangChain, LangGraph, Gemini, RAG</text>
+    <text x="36" y="266" fill="#c8c0b2" font-size="18">ChromaDB, Google ADK, MCP</text>
+
+    <text x="36" y="316" fill="#c9b6e4" font-size="22">Machines and deploys</text>
+    <text x="36" y="348" fill="#f4efe4" font-size="20">Linux, Docker, AWS, GitHub Actions</text>
+    <text x="36" y="376" fill="#c8c0b2" font-size="18">ECS Fargate, Jenkins, Cloud Run</text>
+  </g>
+</svg>
