@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="Jaleed Ahmad night bench, Faisalabad">
+  <defs>
+    <linearGradient id="face" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#10151d"/>
+      <stop offset="100%" stop-color="#17130f"/>
+    </linearGradient>
+    <linearGradient id="lamp" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f0b45a" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#f0b45a" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="scope">
+      <rect x="690" y="78" width="450" height="250" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1200" height="420" rx="22" fill="url(#face)"/>
+  <rect width="1200" height="420" rx="22" fill="url(#lamp)"/>
+
+  <g stroke="#2a3342" stroke-width="1">
+    <path d="M48 0v420M96 0v420M144 0v420M192 0v420M240 0v420M288 0v420M336 0v420M384 0v420M432 0v420M480 0v420M528 0v420M576 0v420M624 0v420"/>
+    <path d="M0 48h1200M0 96h1200M0 144h1200M0 192h1200M0 240h1200M0 288h1200M0 336h1200M0 384h1200"/>
+  </g>
+
+  <rect x="36" y="32" width="1128" height="356" rx="16" fill="none" stroke="#3a3328" stroke-width="1.5"/>
+
+  <text x="64" y="78" fill="#e8a84a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" letter-spacing="3">NIGHT BENCH  ·  FAISALABAD</text>
+  <text x="64" y="168" fill="#f4efe4" font-family="Georgia, 'Times New Roman', serif" font-size="72" font-weight="700">Jaleed Ahmad</text>
+  <text x="64" y="214" fill="#c9b6e4" font-family="Verdana, Geneva, sans-serif" font-size="22">AI/ML engineer  ·  electrical engineering</text>
+  <text x="64" y="258" fill="#c8c0b2" font-family="Verdana, Geneva, sans-serif" font-size="18">Agents, sensors, and the work that has to keep running</text>
+  <text x="64" y="286" fill="#c8c0b2" font-family="Verdana, Geneva, sans-serif" font-size="18">after the demo is over.</text>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">
+    <rect x="64" y="322" width="148" height="34" rx="17" fill="#1c2430" stroke="#3d4a5c"/>
+    <circle cx="84" cy="339" r="5" fill="#8fbfa8"/>
+    <text x="98" y="344" fill="#f4efe4">bench live</text>
+    <rect x="224" y="322" width="168" height="34" rx="17" fill="#1c2430" stroke="#3d4a5c"/>
+    <text x="242" y="344" fill="#e8a84a">cat on duty</text>
+  </g>
+
+  <rect x="690" y="78" width="450" height="250" rx="18" fill="#0b0f14" stroke="#3d4a5c"/>
+  <g clip-path="url(#scope)" stroke="#243040" stroke-width="1">
+    <path d="M690 128h450M690 178h450M690 228h450M690 278h450"/>
+    <path d="M765 78v250M840 78v250M915 78v250M990 78v250M1065 78v250"/>
+  </g>
+  <text x="710" y="106" fill="#8d97a8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">TRACE  ·  TOOL GRAPH</text>
+  <path d="M710 250 C 760 250, 770 168, 820 168 S 880 286, 930 214 S 1000 150, 1048 196 S 1100 250, 1120 214" fill="none" stroke="#e8a84a" stroke-width="3" stroke-linecap="round">
+    <animate attributeName="stroke-dasharray" values="0 640;640 0" dur="2.8s" fill="freeze"/>
+  </path>
+  <circle cx="1120" cy="214" r="5" fill="#c9b6e4">
+    <animate attributeName="opacity" values="0.35;1;0.35" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="710" y="304" fill="#8d97a8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">untrusted input  →  sensitive action</text>
+</svg>

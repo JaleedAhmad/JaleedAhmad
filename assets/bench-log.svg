@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="168" viewBox="0 0 1200 168" role="img" aria-label="Night bench log">
+  <rect width="1200" height="168" rx="18" fill="#121820"/>
+  <rect x="1" y="1" width="1198" height="166" rx="17" fill="none" stroke="#3a3328"/>
+  <text x="36" y="40" fill="#e8a84a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" letter-spacing="2">BENCH LOG</text>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18">
+    <text x="36" y="78" fill="#8d97a8">flowveo</text>
+    <text x="180" y="78" fill="#f4efe4">routing live automation and cleaning webhook payloads</text>
+    <text x="36" y="112" fill="#8d97a8">t8</text>
+    <text x="180" y="112" fill="#f4efe4">RAG pipelines, Linux, Docker, and deploy paths</text>
+    <text x="36" y="146" fill="#8d97a8">cat</text>
+    <text x="180" y="146" fill="#c9b6e4">still typing on the night shift</text>
+  </g>
+</svg>
