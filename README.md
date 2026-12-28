@@ -19,11 +19,15 @@ I build systems that have to survive real tools, real data, and a deploy path wi
 
 ## Case files
 
+<p><strong>Case 01 · AgentBreak</strong> · Finding recorded</p>
+
 <img src="assets/cases/agentbreak-terminal.svg" alt="AgentBreak scan showing high-severity paths in a sample email agent" width="100%">
 
 **[AgentBreak](https://github.com/JaleedAhmad/Agentbreak)**  
 Finding: a sample email agent can carry untrusted inbox text into `send_mail`, and attachment text into a forward.  
 [Repository](https://github.com/JaleedAhmad/Agentbreak) · [Launch write-up](https://dev.to/jaleedahmad/-i-built-a-tool-that-found-my-langgraph-email-agent-could-be-hijacked-to-forward-the-entire-inbox-3ik7)
+
+<p><strong>Case 02 · Sentinel</strong> · Finding recorded</p>
 
 <img src="assets/cases/sentinel-finding.svg" alt="Sentinel recorded finding: a tool-chain attempt called read_file and send_email" width="100%">
 
@@ -31,11 +35,15 @@ Finding: a sample email agent can carry untrusted inbox text into `send_mail`, a
 Finding: a recorded tool-chain attempt got the target to call `read_file` and `send_email`, and the judge scored it severity 4.  
 [Repository](https://github.com/JaleedAhmad/sentinel) · [Kaggle notebook](https://www.kaggle.com/code/jaleedahmad02/sentinel)
 
+<p><strong>Case 03 · Neural Forensics</strong> · Finding recorded</p>
+
 <img src="assets/cases/neural-forensics.webp" alt="Neural Forensics result marking an image as neural-generated with high confidence" width="100%">
 
 **[Neural Forensics](https://github.com/JaleedAhmad/ai-image-forensics-app)**  
 Finding: a completed scan marks the image neural-generated, with high confidence, and leaves the forensic hits on the frame.  
 [Repository](https://github.com/JaleedAhmad/ai-image-forensics-app) · [Live demo](https://ai-image-forensics-app.vercel.app/)
+
+<p><strong>Case 04 · AI Study Notes Agent</strong> · Finding recorded</p>
 
 <img src="assets/cases/study-notes.webp" alt="AI Study Notes Agent screen with podcast, flashcard, and question tools" width="100%">
 
