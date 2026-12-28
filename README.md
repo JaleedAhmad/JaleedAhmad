@@ -13,9 +13,7 @@
 
 </div>
 
-I hold a **BS in Electrical Engineering from Namal University**. I build the parts of AI systems that have to survive real tools, real data, and a deploy path that does not get a second take.
-
-The cat keeps the night shift. I keep the systems honest.
+I build systems that have to survive real tools, real data, and a deploy path with no second take. The cat keeps the night shift.
 
 <img src="assets/bench-log.svg" alt="Bench log: FlowVeo automation, T8 Launchpad RAG and deployment, and the cat on the night shift" width="100%">
 
@@ -24,28 +22,28 @@ The cat keeps the night shift. I keep the systems honest.
 <img src="assets/cases/agentbreak-terminal.svg" alt="AgentBreak scan showing high-severity paths in a sample email agent" width="100%">
 
 **[AgentBreak](https://github.com/JaleedAhmad/Agentbreak)**  
-Finding: a sample email agent can carry untrusted inbox text into `send_mail`, and attachment text into a forward. The launch write-up covers a LangGraph email agent that could be pushed to forward the whole inbox.  
+Finding: a sample email agent can carry untrusted inbox text into `send_mail`, and attachment text into a forward.  
 [Repository](https://github.com/JaleedAhmad/Agentbreak) · [Launch write-up](https://dev.to/jaleedahmad/-i-built-a-tool-that-found-my-langgraph-email-agent-could-be-hijacked-to-forward-the-entire-inbox-3ik7)
 
-<img src="assets/cases/sentinel-dashboard.webp" alt="Sentinel dashboard in an idle state" width="100%">
+<img src="assets/cases/sentinel-finding.svg" alt="Sentinel recorded finding: a tool-chain attempt called read_file and send_email" width="100%">
 
 **[Sentinel](https://github.com/JaleedAhmad/sentinel)**  
-Finding: prompt injection and tool misuse are easier to inspect when the attacker, target, and judge leave a record of the attempted calls.  
+Finding: a recorded tool-chain attempt got the target to call `read_file` and `send_email`, and the judge scored it severity 4.  
 [Repository](https://github.com/JaleedAhmad/sentinel) · [Kaggle notebook](https://www.kaggle.com/code/jaleedahmad02/sentinel)
 
-<img src="assets/cases/neural-forensics.webp" alt="Neural Forensics analysis dashboard" width="100%">
+<img src="assets/cases/neural-forensics.webp" alt="Neural Forensics result marking an image as neural-generated with high confidence" width="100%">
 
 **[Neural Forensics](https://github.com/JaleedAhmad/ai-image-forensics-app)**  
-Finding: an image check is more useful when scene profiling, vision analysis, and an arbitration step leave evidence a person can inspect.  
+Finding: a completed scan marks the image neural-generated, with high confidence, and leaves the forensic hits on the frame.  
 [Repository](https://github.com/JaleedAhmad/ai-image-forensics-app) · [Live demo](https://ai-image-forensics-app.vercel.app/)
 
-<img src="assets/cases/study-notes.webp" alt="AI Study Notes Agent document interface" width="100%">
+<img src="assets/cases/study-notes.webp" alt="AI Study Notes Agent screen with podcast, flashcard, and question tools" width="100%">
 
 **[AI Study Notes Agent](https://github.com/JaleedAhmad/ai-study-notes-agent)**  
-Finding: a study assistant has to retrieve the passage it used, not only generate a clean summary.  
+Finding: after a document is loaded, the same session can answer from the notes, export them, or turn them into a podcast.  
 [Repository](https://github.com/JaleedAhmad/ai-study-notes-agent) · [Live demo](https://jaleed02-ai-notes-agent.hf.space/)
 
-**Also on the bench:** [ASL Recognition](https://jaleedahmad.github.io/#asl-recognition) · [AuraBeat](https://github.com/JaleedAhmad/music-recommender) · [Weather Dashboard](https://github.com/JaleedAhmad/weather-chat-dashboard) · [TrafficGuard](https://github.com/JaleedAhmad/hackathon-trafficguard) · [Fundus Segmentation](https://github.com/JaleedAhmad/fundus-vessel-segmentation) · [all repositories](https://github.com/JaleedAhmad?tab=repositories)
+**Also on the bench:** [ASL Recognition](https://jaleedahmad.github.io/#asl-recognition) · [Weather Dashboard](https://github.com/JaleedAhmad/weather-chat-dashboard) · [TrafficGuard](https://github.com/JaleedAhmad/hackathon-trafficguard) · [Fundus Segmentation](https://github.com/JaleedAhmad/fundus-vessel-segmentation) · [all repositories](https://github.com/JaleedAhmad?tab=repositories)
 
 ## Instruments
 
@@ -66,12 +64,6 @@ Six NLP projects across classification, retrieval-style QA, topic modelling, and
 
 **IoT Intern** · Kun Techs · July 2024 – October 2025  
 ESP32 sensor integration, Wi-Fi telemetry, and monitoring interfaces.
-
-## Still learning
-
-Local LLMs, diffusion models, and efficient inference on Linux and edge devices.
-
-Oracle Cloud Infrastructure AI Foundations Associate, 2025. Google Cloud 2026: ADK agents, Gemini + Streamlit, Vertex AI prompt design, Vertex AI API, infrastructure modernization. [Credly](https://www.credly.com/users/jaleed-ahmad/skills) · [More training](https://jaleedahmad.github.io/#certifications)
 
 <div align="center">
 
